@@ -1,0 +1,10 @@
+# dataset (large, governed by Kaggle competition rules - do not upload)
+*.tsv
+*.csv
+*.7z
+*.zip
+# generated outputs
+results/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
